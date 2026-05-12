@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Reservar mesa — La Corte Italiana</title>
+<meta name="description" content="Reserva tu mesa en La Corte Italiana, restaurante italiano frente al mar en el Paseo Marítimo de Fuengirola." />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+__STYLES__
+</head>
+<body class="page-reservations">
+
+<header class="site-header" id="siteHeader">
+  <div class="header-inner">
+    <a href="index.html" class="brand">
+      <span class="brand-mark">LC</span>
+      <span class="brand-text">
+        <span class="brand-name">La Corte Italiana</span>
+        <span class="brand-sub">Fuengirola · Costa del Sol</span>
+      </span>
+    </a>
+    <nav class="primary-nav" aria-label="Principal">
+      <a href="index.html">Inicio</a>
+      <a href="menu.html">Carta</a>
+      <a href="about.html">Nosotros</a>
+      <a href="events.html">Eventos</a>
+      <a href="gallery.html">Galería</a>
+      <a href="contact.html">Contacto</a>
+      <a href="reservations.html" class="nav-cta active">Reservar</a>
+    </nav>
+    <button class="nav-toggle" aria-label="Abrir menú" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<section class="page-hero reservation-hero">
+  <div class="wrap">
+    <p class="eyebrow">Prenotazione · Reservas</p>
+    <h1>Reserva tu mesa<br><em>frente al mar</em></h1>
+    <p class="lead">Compártenos los detalles y nuestro equipo confirmará tu reserva en menos de dos horas. Para grupos de más de 8 personas, llámanos directamente.</p>
+  </div>
+</section>
+
+<main class="reservation-main wrap">
+  <div class="reservation-grid">
+
+    <form class="reservation-form" id="reservationForm" novalidate>
+      <h2>Hazlo en un minuto</h2>
+      <p class="form-intro">Indica fecha, hora y número de comensales. Te confirmaremos por email.</p>
+
+      <div class="field-row">
+        <div class="field">
+          <label for="firstName">Nombre</label>
+          <input type="text" id="firstName" name="firstName" placeholder="Marco" required />
+        </div>
+        <div class="field">
+          <label for="lastName">Apellido</label>
+          <input type="text" id="lastName" name="lastName" placeholder="Rossi" required />
+        </div>
+      </div>
+
+      <div class="field-row">
+        <div class="field">
+          <label for="email">Email</label>
+          <input type="email" id="email" name="email" placeholder="tu@email.com" required />
+        </div>
+        <div class="field">
+          <label for="phone">Teléfono</label>
+          <input type="tel" id="phone" name="phone" placeholder="+34 600 000 000" required />
+        </div>
+      </div>
+
+      <div class="field-row">
+        <div class="field">
+          <label for="date">Fecha</label>
+          <input type="date" id="date" name="date" required />
+        </div>
+        <div class="field">
+          <label for="time">Hora</label>
+          <select id="time" name="time" required>
+            <option value="" disabled selected>Selecciona</option>
+            <optgroup label="Comida">
+              <option>13:00</option><option>13:30</option>
+              <option>14:00</option><option>14:30</option>
+              <option>15:00</option><option>15:30</option>
+            </optgroup>
+            <optgroup label="Cena">
+              <option>19:30</option><option>20:00</option>
+              <option>20:30</option><option>21:00</option>
+              <option>21:30</option><option>22:00</option>
+              <option>22:30</option><option>23:00</option>
+            </optgroup>
+          </select>
+        </div>
+        <div class="field">
+          <label for="guests">Comensales</label>
+          <select id="guests" name="guests" required>
+            <option value="" disabled selected>Personas</option>
+            <option>1</option><option>2</option><option>3</option><option>4</option>
+            <option>5</option><option>6</option><option>7</option><option>8</option>
+            <option value="more">Más de 8 (llámanos)</option>
+          </select>
+        </div>
+      </div>
+
+      <fieldset class="prefs">
+        <legend>Preferencias (opcional)</legend>
+        <div class="chips">
+          <label><input type="checkbox" name="prefs" value="terraza" /><span>Terraza junto al mar</span></label>
+          <label><input type="checkbox" name="prefs" value="interior" /><span>Salón interior</span></label>
+          <label><input type="checkbox" name="prefs" value="aniversario" /><span>Aniversario</span></label>
+          <label><input type="checkbox" name="prefs" value="cumpleanos" /><span>Cumpleaños</span></label>
+          <label><input type="checkbox" name="prefs" value="negocios" /><span>Cena de negocios</span></label>
+          <label><input type="checkbox" name="prefs" value="ninos" /><span>Trona / niños</span></label>
+        </div>
+      </fieldset>
+
+      <div class="field">
+        <label for="notes">Notas para el restaurante</label>
+        <textarea id="notes" name="notes" rows="3" placeholder="Alergias, intolerancias, ocasiones especiales, peticiones de mesa..."></textarea>
+      </div>
+
+      <label class="consent">
+        <input type="checkbox" required />
+        <span>He leído y acepto la política de privacidad y los términos de reserva.</span>
+      </label>
+
+      <button type="submit" class="btn btn-primary btn-block">Solicitar reserva</button>
+      <p class="form-note">Recibirás un email de confirmación. Si no tienes respuesta en 2h, llámanos al <a href="tel:+34952000000">+34 952 00 00 00</a>.</p>
+
+      <div class="success" id="successMsg" role="status" aria-live="polite" hidden>
+        <h3>¡Grazie mille! 🍝</h3>
+        <p>Hemos recibido tu solicitud. Te confirmaremos por email en breve.</p>
+      </div>
+    </form>
+
+    <aside class="reservation-aside">
+      <div class="aside-card">
+        <p class="eyebrow">Visit us</p>
+        <h3>Información</h3>
+        <ul class="aside-list">
+          <li>
+            <strong>Dirección</strong>
+            <span>Paseo Marítimo Rey de España, 11<br>29640 Fuengirola, Málaga</span>
+          </li>
+          <li>
+            <strong>Horario</strong>
+            <span>Lunes a domingo<br>8:30 — 00:00</span>
+          </li>
+          <li>
+            <strong>Teléfono</strong>
+            <a href="tel:+34952000000">+34 952 00 00 00</a>
+          </li>
+          <li>
+            <strong>Email</strong>
+            <a href="mailto:hola@lacorteitaliana.es">hola@lacorteitaliana.es</a>
+          </li>
+        </ul>
+      </div>
+
+      <div class="aside-card aside-policy">
+        <h3>Política de reservas</h3>
+        <ul>
+          <li>Mantenemos la mesa <strong>15 minutos</strong> tras la hora reservada.</li>
+          <li>Para grupos de <strong>más de 8</strong> personas, contáctanos por teléfono.</li>
+          <li>Cancelaciones gratuitas hasta <strong>4 horas antes</strong>.</li>
+          <li>Avísanos de cualquier <strong>alergia o intolerancia</strong>.</li>
+        </ul>
+      </div>
+
+      <div class="aside-card aside-quote">
+        <p>“Si la pasta es buena, la conversación es mejor.”</p>
+        <span>— Nonna Lucia</span>
+      </div>
+    </aside>
+
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap footer-grid">
+    <div>
+      <span class="brand-mark light">LC</span>
+      <h3>La Corte Italiana</h3>
+      <p>Cocina italiana frente al mar. Paseo Marítimo Rey de España, 11 · Fuengirola.</p>
+    </div>
+    <div>
+      <h4>Navegación</h4>
+      <ul>
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="menu.html">Carta</a></li>
+        <li><a href="about.html">Nosotros</a></li>
+        <li><a href="events.html">Eventos</a></li>
+        <li><a href="gallery.html">Galería</a></li>
+        <li><a href="reservations.html">Reservar</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Horario</h4>
+      <p>Lunes a domingo<br>8:30 — 00:00</p>
+    </div>
+    <div>
+      <h4>Síguenos</h4>
+      <ul class="socials">
+        <li><a href="#" aria-label="Instagram">Instagram</a></li>
+        <li><a href="#" aria-label="Facebook">Facebook</a></li>
+        <li><a href="#" aria-label="TripAdvisor">TripAdvisor</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>© <span id="year"></span> La Corte Italiana · Fatto con amore in Costa del Sol</p>
+  </div>
+</footer>
+
+__SCRIPT__
+</body>
+</html>

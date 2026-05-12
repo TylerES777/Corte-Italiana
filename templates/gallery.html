@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Galería — La Corte Italiana</title>
+<meta name="description" content="Fotografías de La Corte Italiana: platos, ambiente, terraza y noches especiales en el Paseo Marítimo de Fuengirola." />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+__STYLES__
+</head>
+<body class="page-gallery">
+
+<header class="site-header" id="siteHeader">
+  <div class="header-inner">
+    <a href="index.html" class="brand">
+      <span class="brand-mark">LC</span>
+      <span class="brand-text">
+        <span class="brand-name">La Corte Italiana</span>
+        <span class="brand-sub">Fuengirola · Costa del Sol</span>
+      </span>
+    </a>
+    <nav class="primary-nav" aria-label="Principal">
+      <a href="index.html">Inicio</a>
+      <a href="menu.html">Carta</a>
+      <a href="about.html">Nosotros</a>
+      <a href="events.html">Eventos</a>
+      <a href="gallery.html" class="active">Galería</a>
+      <a href="contact.html">Contacto</a>
+      <a href="reservations.html" class="nav-cta">Reservar</a>
+    </nav>
+    <button class="nav-toggle" aria-label="Abrir menú" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<section class="page-hero">
+  <div class="wrap">
+    <p class="eyebrow">Galleria</p>
+    <h1>Una mirada<br><em>a nuestra mesa</em></h1>
+    <p class="lead">Platos que acabamos de servir, atardeceres en la terraza, momentos de cocina y mesas que cuentan historias.</p>
+  </div>
+</section>
+
+<main class="gallery-page wrap">
+  <div class="gallery-tabs">
+    <button class="active" data-filter="all">Todo</button>
+    <button data-filter="food">Platos</button>
+    <button data-filter="space">Ambiente</button>
+    <button data-filter="terrace">Terraza</button>
+    <button data-filter="people">La gente</button>
+  </div>
+
+  <div class="gallery-grid" id="galleryGrid">
+    <div class="gallery-item tall" data-cat="food" style="background-image:url('https://images.unsplash.com/photo-1551183053-bf91a1d81141?auto=format&fit=crop&w=1000&q=80')"><span>Spaghetti neri ai frutti di mare</span></div>
+    <div class="gallery-item" data-cat="space" style="background-image:url('https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=1000&q=80')"><span>Salón principal</span></div>
+    <div class="gallery-item" data-cat="terrace" style="background-image:url('https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=1000&q=80')"><span>Terraza al atardecer</span></div>
+    <div class="gallery-item wide" data-cat="food" style="background-image:url('https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?auto=format&fit=crop&w=1400&q=80')"><span>Pizza al horno de leña</span></div>
+    <div class="gallery-item" data-cat="people" style="background-image:url('https://images.unsplash.com/photo-1577219491135-ce391730fb2c?auto=format&fit=crop&w=1000&q=80')"><span>Chef Marco al horno</span></div>
+    <div class="gallery-item" data-cat="food" style="background-image:url('https://images.unsplash.com/photo-1473093295043-cdd812d0e601?auto=format&fit=crop&w=1000&q=80')"><span>Tagliatelle ai porcini</span></div>
+    <div class="gallery-item tall" data-cat="terrace" style="background-image:url('https://images.unsplash.com/photo-1559339352-11d035aa65de?auto=format&fit=crop&w=1000&q=80')"><span>Mesas frente al mar</span></div>
+    <div class="gallery-item" data-cat="food" style="background-image:url('https://images.unsplash.com/photo-1571997478779-2adcbbe9ab2f?auto=format&fit=crop&w=1000&q=80')"><span>Pasta fresca del día</span></div>
+    <div class="gallery-item" data-cat="space" style="background-image:url('https://images.unsplash.com/photo-1555396273-367ea4eb4db5?auto=format&fit=crop&w=1000&q=80')"><span>La barra de vinos</span></div>
+    <div class="gallery-item wide" data-cat="space" style="background-image:url('https://images.unsplash.com/photo-1559329007-40df8a9345d8?auto=format&fit=crop&w=1400&q=80')"><span>Comedor por la noche</span></div>
+    <div class="gallery-item" data-cat="food" style="background-image:url('https://images.unsplash.com/photo-1604382354936-07c5d9983bd3?auto=format&fit=crop&w=1000&q=80')"><span>Pizza Truffaldina</span></div>
+    <div class="gallery-item" data-cat="people" style="background-image:url('https://images.unsplash.com/photo-1583394293214-28ded15ee548?auto=format&fit=crop&w=1000&q=80')"><span>Sofia haciendo ravioli</span></div>
+    <div class="gallery-item" data-cat="food" style="background-image:url('https://images.unsplash.com/photo-1528207776546-365bb710ee93?auto=format&fit=crop&w=1000&q=80')"><span>Tiramisú della casa</span></div>
+    <div class="gallery-item tall" data-cat="terrace" style="background-image:url('https://images.unsplash.com/photo-1525268323446-0505b6fe7778?auto=format&fit=crop&w=1000&q=80')"><span>Aperitivo con vistas</span></div>
+    <div class="gallery-item" data-cat="food" style="background-image:url('https://images.unsplash.com/photo-1574894709920-11b28e7367e3?auto=format&fit=crop&w=1000&q=80')"><span>Burrata e prosciutto</span></div>
+  </div>
+</main>
+
+<section class="cta-final" style="margin-top: 60px">
+  <div class="wrap">
+    <p class="eyebrow" style="color:var(--gold-2)">Vivilo dal vivo</p>
+    <h2>Las fotos están bien,<br><em>pero la mesa es mejor</em></h2>
+    <p>Reserva una noche y déjanos hacerlo en directo: pasta fresca, vino italiano y atardecer mediterráneo.</p>
+    <p style="margin-top:36px"><a href="reservations.html" class="btn btn-primary">Reservar mesa</a></p>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="wrap footer-grid">
+    <div>
+      <span class="brand-mark light">LC</span>
+      <h3>La Corte Italiana</h3>
+      <p>Cocina italiana frente al mar. Paseo Marítimo Rey de España, 11 · Fuengirola.</p>
+    </div>
+    <div>
+      <h4>Navegación</h4>
+      <ul>
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="menu.html">Carta</a></li>
+        <li><a href="about.html">Nosotros</a></li>
+        <li><a href="events.html">Eventos</a></li>
+        <li><a href="gallery.html">Galería</a></li>
+        <li><a href="reservations.html">Reservar</a></li>
+        <li><a href="contact.html">Contacto</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Horario</h4>
+      <p>Lunes a domingo<br>8:30 — 00:00</p>
+    </div>
+    <div>
+      <h4>Síguenos</h4>
+      <ul class="socials">
+        <li><a href="#" aria-label="Instagram">Instagram</a></li>
+        <li><a href="#" aria-label="Facebook">Facebook</a></li>
+        <li><a href="#" aria-label="TripAdvisor">TripAdvisor</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>© <span id="year"></span> La Corte Italiana · Fatto con amore in Costa del Sol</p>
+  </div>
+</footer>
+
+__SCRIPT__
+</body>
+</html>
