@@ -330,7 +330,7 @@ em{ font-family:var(--display); font-style:italic; color:var(--wine); font-weigh
 .hero-bg{
   position:absolute;
   inset:0;
-  background-image:url('https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=2400&q=80');
+  background-image:url('caption.jpg');
   background-size:cover;
   background-position:center;
   z-index:0;
@@ -500,20 +500,20 @@ em{ font-family:var(--display); font-style:italic; color:var(--wine); font-weigh
 .frame-1{
   top:0; left:0;
   width:62%; height:65%;
-  background-image:url('https://images.unsplash.com/photo-1551183053-bf91a1d81141?auto=format&fit=crop&w=900&q=80');
+  background-image:url('spaghetti.jpg');
   z-index:1;
 }
 .frame-2{
   top:30%; right:0;
   width:55%; height:55%;
-  background-image:url('https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?auto=format&fit=crop&w=900&q=80');
+  background-image:url('pizza-burrata-cutting.jpg');
   z-index:2;
   border:6px solid var(--cream);
 }
 .frame-3{
   bottom:-2%; left:18%;
   width:42%; height:32%;
-  background-image:url('https://images.unsplash.com/photo-1473093295043-cdd812d0e601?auto=format&fit=crop&w=700&q=80');
+  background-image:url('terrace-customers.jpg');
   z-index:3;
   border:6px solid var(--cream);
 }
@@ -857,8 +857,8 @@ address{ font-style:normal; line-height:1.7; margin-bottom:20px; color:var(--ink
 .cta-final{
   padding:clamp(70px, 9vw, 110px) 0;
   background:
-    linear-gradient(160deg, rgba(20,16,13,0.97) 0%, rgba(31,24,20,0.95) 100%),
-    url('https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=2000&q=80') center/cover;
+    linear-gradient(160deg, rgba(20,16,13,0.90) 0%, rgba(31,24,20,0.85) 100%),
+    url('terrace-customers.jpg') center/cover;
   color:var(--cream);
   text-align:center;
   position:relative;
@@ -1348,6 +1348,34 @@ address{ font-style:normal; line-height:1.7; margin-bottom:20px; color:var(--ink
 .gallery-item.tall{ grid-row:span 2; }
 .gallery-item.wide{ grid-column:span 2; }
 .gallery-item.hide{ display:none; }
+.gallery-item.video{
+  background:linear-gradient(135deg, #1a1410 0%, #2a201a 100%);
+}
+.gallery-item video{
+  position:absolute;
+  inset:0;
+  width:100%;
+  height:100%;
+  object-fit:contain;
+  display:block;
+}
+.gallery-item.video::before{
+  content:'▶';
+  position:absolute;
+  top:14px; right:16px;
+  z-index:2;
+  background:rgba(20,16,13,0.55);
+  color:var(--gold-2);
+  width:34px; height:34px;
+  border-radius:50%;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  font-size:.78rem;
+  backdrop-filter:blur(4px);
+  border:1px solid rgba(216,182,118,0.4);
+  pointer-events:none;
+}
 @media (max-width: 1000px){
   .gallery-grid{ grid-template-columns:repeat(3, 1fr); grid-auto-rows:200px; }
   .gallery-item.wide{ grid-column:span 2; }
@@ -1701,35 +1729,35 @@ address{ font-style:normal; line-height:1.7; margin-bottom:20px; color:var(--ink
       </div>
       <div class="spec-grid">
         <article class="spec">
-          <div class="spec-img" style="background-image:url('https://images.unsplash.com/photo-1473093295043-cdd812d0e601?auto=format&fit=crop&w=900&q=80')"></div>
-          <div class="spec-body">
-            <span class="spec-tag">Pasta · 18 €</span>
-            <h3>Tagliatelle ai porcini</h3>
-            <p>Setas porcini italianas y guanciale crujiente.</p>
-          </div>
-        </article>
-        <article class="spec">
-          <div class="spec-img" style="background-image:url('https://images.unsplash.com/photo-1604382354936-07c5d9983bd3?auto=format&fit=crop&w=900&q=80')"></div>
-          <div class="spec-body">
-            <span class="spec-tag">Pizza · 16 €</span>
-            <h3>Truffaldina</h3>
-            <p>Gambas, jamón serrano y perfume de trufa negra.</p>
-          </div>
-        </article>
-        <article class="spec">
-          <div class="spec-img" style="background-image:url('https://images.unsplash.com/photo-1551183053-bf91a1d81141?auto=format&fit=crop&w=900&q=80')"></div>
+          <div class="spec-img" style="background-image:url('spaghetti-scoglio.jpg')"></div>
           <div class="spec-body">
             <span class="spec-tag">Mare · 17 €</span>
-            <h3>Spaghetti neri ai frutti di mare</h3>
-            <p>Tinta de calamar, mariscos del día, tomate y guindilla.</p>
+            <h3>Spaghetti allo scoglio</h3>
+            <p>Gambas, almejas, calamares, tomate fresco y un toque de guindilla.</p>
           </div>
         </article>
         <article class="spec">
-          <div class="spec-img" style="background-image:url('https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?auto=format&fit=crop&w=900&q=80')"></div>
+          <div class="spec-img" style="background-image:url('pizza-prosciutto-mozzarella.jpg')"></div>
+          <div class="spec-body">
+            <span class="spec-tag">Pizza · 16 €</span>
+            <h3>Pizza La Corte</h3>
+            <p>Masa madre 48h, jamón serrano, mozzarella fresca, rúcula y crema balsámica.</p>
+          </div>
+        </article>
+        <article class="spec">
+          <div class="spec-img" style="background-image:url('tagliatelle-funghi-guanciale.jpg')"></div>
           <div class="spec-body">
             <span class="spec-tag">Pasta fresca · 18 €</span>
-            <h3>Tagliolini al ragù di polipo</h3>
-            <p>Ragù de pulpo cocinado a fuego lento.</p>
+            <h3>Tagliatelle funghi e guanciale</h3>
+            <p>Pasta fresca, funghi porcini italianos y guanciale crujiente.</p>
+          </div>
+        </article>
+        <article class="spec">
+          <div class="spec-img" style="background-image:url('burrata.jpg')"></div>
+          <div class="spec-body">
+            <span class="spec-tag">Antipasti · 13,50 €</span>
+            <h3>Burratina con rúcula</h3>
+            <p>Burrata fresca de Puglia, rúcula, tomate cherry y crema balsámica.</p>
           </div>
         </article>
       </div>

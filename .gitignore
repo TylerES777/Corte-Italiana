@@ -16,3 +16,13 @@ assets/
 
 # Logs
 *.log
+
+# Vercel
+.vercel/
+
+# Saved-page junk (Instagram dump used for image scraping)
+Instagram.html
+Instagram_files/
+
+# Old redirect stub
+_redirect_to_vercel/

@@ -48,27 +48,55 @@ __STYLES__
   <div class="gallery-tabs">
     <button class="active" data-filter="all">Todo</button>
     <button data-filter="food">Platos</button>
-    <button data-filter="space">Ambiente</button>
+    <button data-filter="pizza">Pizza</button>
     <button data-filter="terrace">Terraza</button>
-    <button data-filter="people">La gente</button>
+    <button data-filter="people">La famiglia</button>
   </div>
 
   <div class="gallery-grid" id="galleryGrid">
-    <div class="gallery-item tall" data-cat="food" style="background-image:url('https://images.unsplash.com/photo-1551183053-bf91a1d81141?auto=format&fit=crop&w=1000&q=80')"><span>Spaghetti neri ai frutti di mare</span></div>
-    <div class="gallery-item" data-cat="space" style="background-image:url('https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=1000&q=80')"><span>Salón principal</span></div>
-    <div class="gallery-item" data-cat="terrace" style="background-image:url('https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=1000&q=80')"><span>Terraza al atardecer</span></div>
-    <div class="gallery-item wide" data-cat="food" style="background-image:url('https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?auto=format&fit=crop&w=1400&q=80')"><span>Pizza al horno de leña</span></div>
-    <div class="gallery-item" data-cat="people" style="background-image:url('https://images.unsplash.com/photo-1577219491135-ce391730fb2c?auto=format&fit=crop&w=1000&q=80')"><span>Chef Marco al horno</span></div>
-    <div class="gallery-item" data-cat="food" style="background-image:url('https://images.unsplash.com/photo-1473093295043-cdd812d0e601?auto=format&fit=crop&w=1000&q=80')"><span>Tagliatelle ai porcini</span></div>
-    <div class="gallery-item tall" data-cat="terrace" style="background-image:url('https://images.unsplash.com/photo-1559339352-11d035aa65de?auto=format&fit=crop&w=1000&q=80')"><span>Mesas frente al mar</span></div>
-    <div class="gallery-item" data-cat="food" style="background-image:url('https://images.unsplash.com/photo-1571997478779-2adcbbe9ab2f?auto=format&fit=crop&w=1000&q=80')"><span>Pasta fresca del día</span></div>
-    <div class="gallery-item" data-cat="space" style="background-image:url('https://images.unsplash.com/photo-1555396273-367ea4eb4db5?auto=format&fit=crop&w=1000&q=80')"><span>La barra de vinos</span></div>
-    <div class="gallery-item wide" data-cat="space" style="background-image:url('https://images.unsplash.com/photo-1559329007-40df8a9345d8?auto=format&fit=crop&w=1400&q=80')"><span>Comedor por la noche</span></div>
-    <div class="gallery-item" data-cat="food" style="background-image:url('https://images.unsplash.com/photo-1604382354936-07c5d9983bd3?auto=format&fit=crop&w=1000&q=80')"><span>Pizza Truffaldina</span></div>
-    <div class="gallery-item" data-cat="people" style="background-image:url('https://images.unsplash.com/photo-1583394293214-28ded15ee548?auto=format&fit=crop&w=1000&q=80')"><span>Sofia haciendo ravioli</span></div>
-    <div class="gallery-item" data-cat="food" style="background-image:url('https://images.unsplash.com/photo-1528207776546-365bb710ee93?auto=format&fit=crop&w=1000&q=80')"><span>Tiramisú della casa</span></div>
-    <div class="gallery-item tall" data-cat="terrace" style="background-image:url('https://images.unsplash.com/photo-1525268323446-0505b6fe7778?auto=format&fit=crop&w=1000&q=80')"><span>Aperitivo con vistas</span></div>
-    <div class="gallery-item" data-cat="food" style="background-image:url('https://images.unsplash.com/photo-1574894709920-11b28e7367e3?auto=format&fit=crop&w=1000&q=80')"><span>Burrata e prosciutto</span></div>
+    <div class="gallery-item tall" data-cat="food" style="background-image:url('spaghetti-scoglio.jpg')"><span>Spaghetti allo scoglio</span></div>
+    <div class="gallery-item tall video" data-cat="terrace">
+      <video src="video-corte.mp4" autoplay muted loop playsinline preload="metadata" aria-label="La Corte en movimiento"></video>
+      <span>La Corte en movimiento</span>
+    </div>
+    <div class="gallery-item" data-cat="terrace" style="background-image:url('terrace-customers.jpg')"><span>Sobremesa en el Paseo</span></div>
+    <div class="gallery-item" data-cat="pizza" style="background-image:url('pizza-burrata-cutting.jpg')"><span>Pizza con burrata fresca</span></div>
+    <div class="gallery-item wide" data-cat="terrace" style="background-image:url('caption.jpg')"><span>Pizza, pasta y mar — mediodía en la terraza</span></div>
+    <div class="gallery-item tall video" data-cat="food">
+      <video src="video-corte-2.mp4" autoplay muted loop playsinline preload="metadata" aria-label="En la cocina"></video>
+      <span>Detrás del fogón</span>
+    </div>
+    <div class="gallery-item" data-cat="food" style="background-image:url('burrata.jpg')"><span>Burratina con rúcula</span></div>
+    <div class="gallery-item" data-cat="food" style="background-image:url('tagliatelle-funghi-guanciale.jpg')"><span>Tagliatelle funghi e guanciale</span></div>
+    <div class="gallery-item tall" data-cat="people" style="background-image:url('carbonara-customer.jpg')"><span>Comer con vistas al mar</span></div>
+    <div class="gallery-item" data-cat="pizza" style="background-image:url('pizza-prosciutto-mozzarella.jpg')"><span>Pizza La Corte</span></div>
+    <div class="gallery-item tall video" data-cat="pizza">
+      <video src="video-corte-3.mp4" autoplay muted loop playsinline preload="metadata" aria-label="Pizza al horno"></video>
+      <span>Del horno a la mesa</span>
+    </div>
+    <div class="gallery-item" data-cat="food" style="background-image:url('spaghetti-neri-frutti.jpg')"><span>Spaghetti neri ai frutti di mare</span></div>
+    <div class="gallery-item" data-cat="food" style="background-image:url('gnocchi-pesto-burrata.jpg')"><span>Gnocchi al pesto con burrata</span></div>
+    <div class="gallery-item" data-cat="food" style="background-image:url('paccheri-pomodoro.jpg')"><span>Paccheri al pomodoro</span></div>
+    <div class="gallery-item tall video" data-cat="people">
+      <video src="video-corte-4.mp4" autoplay muted loop playsinline preload="metadata" aria-label="La famiglia"></video>
+      <span>La famiglia en acción</span>
+    </div>
+    <div class="gallery-item wide" data-cat="people" style="background-image:url('team-group.jpg'); background-position:center top"><span>La famiglia La Corte</span></div>
+    <div class="gallery-item tall video" data-cat="food">
+      <video src="video-corte-5.mp4" autoplay muted loop playsinline preload="metadata" aria-label="Pasta fresca"></video>
+      <span>Pasta fresca, hecha hoy</span>
+    </div>
+    <div class="gallery-item" data-cat="food" style="background-image:url('caprese-tuna.jpg')"><span>Ensalada caprese con atún</span></div>
+    <div class="gallery-item" data-cat="food" style="background-image:url('pulpo.jpg')"><span>Pulpo a la brasa</span></div>
+    <div class="gallery-item" data-cat="food" style="background-image:url('our-cocktails.jpg')"><span>Cócteles della casa</span></div>
+    <div class="gallery-item" data-cat="pizza" style="background-image:url('pizza-prosciutto-tortellini.jpg')"><span>Pizza al prosciutto e tortellini al pesto</span></div>
+    <div class="gallery-item" data-cat="people" style="background-image:url('staff-giulia.jpg'); background-position:center top"><span>Roberta, propietaria de la casa</span></div>
+    <div class="gallery-item" data-cat="people" style="background-image:url('waiter-serving.jpg'); background-position:center top"><span>Servicio en la terraza</span></div>
+    <div class="gallery-item tall" data-cat="people" style="background-image:url('carbonara-customer-2.jpg')"><span>Una pausa frente al Mediterráneo</span></div>
+    <div class="gallery-item" data-cat="food" style="background-image:url('spaghetti.jpg')"><span>Spaghetti neri con vista al mar</span></div>
+    <div class="gallery-item" data-cat="food" style="background-image:url('club-sandwich-with-chips.jpg')"><span>Club sandwich con patatas</span></div>
+    <div class="gallery-item" data-cat="food" style="background-image:url('p-20190921-143011-largejpg.jpg')"><span>Panino al prosciutto</span></div>
+    <div class="gallery-item" data-cat="terrace" style="background-image:url('photo1jpg.jpg')"><span>Mesas frente al Paseo</span></div>
   </div>
 </main>
 

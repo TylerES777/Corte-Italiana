@@ -330,7 +330,7 @@ em{ font-family:var(--display); font-style:italic; color:var(--wine); font-weigh
 .hero-bg{
   position:absolute;
   inset:0;
-  background-image:url('https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=2400&q=80');
+  background-image:url('caption.jpg');
   background-size:cover;
   background-position:center;
   z-index:0;
@@ -500,20 +500,20 @@ em{ font-family:var(--display); font-style:italic; color:var(--wine); font-weigh
 .frame-1{
   top:0; left:0;
   width:62%; height:65%;
-  background-image:url('https://images.unsplash.com/photo-1551183053-bf91a1d81141?auto=format&fit=crop&w=900&q=80');
+  background-image:url('spaghetti.jpg');
   z-index:1;
 }
 .frame-2{
   top:30%; right:0;
   width:55%; height:55%;
-  background-image:url('https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?auto=format&fit=crop&w=900&q=80');
+  background-image:url('pizza-burrata-cutting.jpg');
   z-index:2;
   border:6px solid var(--cream);
 }
 .frame-3{
   bottom:-2%; left:18%;
   width:42%; height:32%;
-  background-image:url('https://images.unsplash.com/photo-1473093295043-cdd812d0e601?auto=format&fit=crop&w=700&q=80');
+  background-image:url('terrace-customers.jpg');
   z-index:3;
   border:6px solid var(--cream);
 }
@@ -857,8 +857,8 @@ address{ font-style:normal; line-height:1.7; margin-bottom:20px; color:var(--ink
 .cta-final{
   padding:clamp(70px, 9vw, 110px) 0;
   background:
-    linear-gradient(160deg, rgba(20,16,13,0.97) 0%, rgba(31,24,20,0.95) 100%),
-    url('https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=2000&q=80') center/cover;
+    linear-gradient(160deg, rgba(20,16,13,0.90) 0%, rgba(31,24,20,0.85) 100%),
+    url('terrace-customers.jpg') center/cover;
   color:var(--cream);
   text-align:center;
   position:relative;
@@ -1348,6 +1348,34 @@ address{ font-style:normal; line-height:1.7; margin-bottom:20px; color:var(--ink
 .gallery-item.tall{ grid-row:span 2; }
 .gallery-item.wide{ grid-column:span 2; }
 .gallery-item.hide{ display:none; }
+.gallery-item.video{
+  background:linear-gradient(135deg, #1a1410 0%, #2a201a 100%);
+}
+.gallery-item video{
+  position:absolute;
+  inset:0;
+  width:100%;
+  height:100%;
+  object-fit:contain;
+  display:block;
+}
+.gallery-item.video::before{
+  content:'▶';
+  position:absolute;
+  top:14px; right:16px;
+  z-index:2;
+  background:rgba(20,16,13,0.55);
+  color:var(--gold-2);
+  width:34px; height:34px;
+  border-radius:50%;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  font-size:.78rem;
+  backdrop-filter:blur(4px);
+  border:1px solid rgba(216,182,118,0.4);
+  pointer-events:none;
+}
 @media (max-width: 1000px){
   .gallery-grid{ grid-template-columns:repeat(3, 1fr); grid-auto-rows:200px; }
   .gallery-item.wide{ grid-column:span 2; }
@@ -1716,22 +1744,22 @@ address{ font-style:normal; line-height:1.7; margin-bottom:20px; color:var(--ink
     </div>
     <div class="team-grid">
       <article class="team-card">
-        <div class="team-photo" style="background-image:url('https://images.unsplash.com/photo-1577219491135-ce391730fb2c?auto=format&fit=crop&w=700&q=80')"></div>
-        <h3>Marco Greco</h3>
-        <span class="team-role">Chef ejecutivo · Cofundador</span>
-        <p>Napolitano de tercera generación. Trabajó en Roma y Milán antes de cruzar el mar y plantar su horno de leña en Fuengirola.</p>
+        <div class="team-photo" style="background-image:url('chef-andrea.jpg'); background-position:center top"></div>
+        <h3>Andrea Palma</h3>
+        <span class="team-role">Chef ejecutivo · Cocina italiana</span>
+        <p>Desde Nápoles, con más de 10 años en cocinas internacionales. Cocina totalmente artesanal: pasta fresca hecha a mano, masas tradicionales y los sabores auténticos de Italia.</p>
       </article>
       <article class="team-card">
-        <div class="team-photo" style="background-image:url('https://images.unsplash.com/photo-1583394293214-28ded15ee548?auto=format&fit=crop&w=700&q=80')"></div>
-        <h3>Sofia Romano</h3>
-        <span class="team-role">Pastaia · Pasta fresca</span>
-        <p>Creció amasando con su madre en Bolonia. Cada mañana hace los tagliatelle, los ravioli y los gnocchi a mano.</p>
+        <div class="team-photo" style="background-image:url('staff-giulia.jpg'); background-position:center top"></div>
+        <h3>Roberta Salerno</h3>
+        <span class="team-role">Propietaria · Anfitriona</span>
+        <p>El alma de la casa. Te recibe en la puerta, te recomienda el plato del día y se asegura de que nadie se vaya sin un café o un limoncello.</p>
       </article>
       <article class="team-card">
-        <div class="team-photo" style="background-image:url('https://images.unsplash.com/photo-1622021142947-da7dedc7c39a?auto=format&fit=crop&w=700&q=80')"></div>
-        <h3>Andrés Martín</h3>
-        <span class="team-role">Maître · Sumiller</span>
-        <p>Malagueño enamorado de Italia. Te recomendará el vino exacto para tu plato, con una sonrisa y una historia detrás.</p>
+        <div class="team-photo" style="background-image:url('riccardo-colombara.jpg'); background-position:center 18%"></div>
+        <h3>Riccardo Colombara</h3>
+        <span class="team-role">Camarero · La cara de la casa</span>
+        <p>Italiano de pura cepa y mascota oficial de La Corte. Camarero de profesión, anfitrión por vocación: si has cenado con nosotros, probablemente fue Riccardo quien te recibió con una sonrisa.</p>
       </article>
     </div>
   </div>
